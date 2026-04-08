@@ -1,3 +1,13 @@
+# Para rodar localmente
+
+Clone o repositório:
+
+`git clone https://github.com/HellenCristinaP/To-do-List`
+
+Execute o comando:
+
+`npm run dev`
+
 # Funcionalidade Principal
 
 O usuário deve conseguir:
@@ -23,3 +33,6 @@ Exemplos: manipulação de localStorage, controle de input, filtros, etc.
 Memoization
 - [X] Utilizar useMemo ou React.memo para evitar renderizações desnecessárias
 - [X] Aplicar em componentes como lista de tarefas ou filtros, se possível
+
+# Tecnologias utilizadas
+React, MockAPI, Vite
